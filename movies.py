@@ -1,5 +1,5 @@
 last_id = 0
---- Коммит 1: add_movie ---
+
 def add_movie(movies):
     global last_id
     title = input("Название фильма: ").strip()
@@ -17,14 +17,14 @@ def add_movie(movies):
     last_id += 1
     movies.append({"id": last_id, "title": title, "genre": genre, "duration": int(text)})
     print("Фильм добавлен, ID:", last_id)
---- Коммит 2: show_movies ---
+
 def show_movies(movies):
     if not movies:
         print("Список фильмов пуст")
         return
     for movie in movies:
         print(movie["id"], movie["title"], movie["genre"], movie["duration"], "мин")
---- Коммит 3: delete_movie ---
+
 def delete_movie(movies):
     text = input("ID фильма для удаления: ").strip()
     if not text.isdigit():
