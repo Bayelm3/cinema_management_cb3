@@ -35,4 +35,4 @@ def delete_movie(movies):
             movies.remove(movie)
             print("Удалено:", movie["title"])
             return
-    print("Фильм не найден") 
+    print("Фильм не найден")  
