@@ -22,3 +22,8 @@ def show_menu():
 while True:
     show_menu()
     choice = input("Выберите действие: ").strip()
+    if choice == "0":
+        print("До свидания!")
+        break
+    else:
+        print("Неверный пункт меню")
