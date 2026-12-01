@@ -61,7 +61,7 @@ def show_bookings(bookings, sessions):
             if s["id"] == b["session_id"]:
                 when = s["date"] + " " + s["time"]
         print(b["id"], b["customer_name"], "ряд", b["row"], "место", b["seat"], when)
---- Коммит 3: отмена ---
+
 def cancel_booking(bookings):
     text = input("ID брони для отмены: ").strip()
     if not text.isdigit():
