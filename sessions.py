@@ -1,5 +1,4 @@
 last_id = 0
---- Коммит 1: создание сеанса ---
 def add_session(sessions, movies, halls):
     global last_id
     if not movies or not halls:
@@ -12,7 +11,6 @@ print("Залы:")
 for hall in halls:
     print(hall["id"], hall["name"])
 
-# --- Коммит 2: проверки ---
 movie_text = input("ID фильма: ").strip()
 hall_text = input("ID зала: ").strip()
 if not movie_text.isdigit() or not hall_text.isdigit():
