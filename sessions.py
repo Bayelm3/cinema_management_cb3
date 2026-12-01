@@ -35,7 +35,6 @@ last_id += 1
 sessions.append({"id": last_id, "movie_id": movie_id, "hall_id": hall_id,
                  "date": date, "time": time})
 print("Сеанс добавлен, ID:", last_id)
---- Коммит 3: расписание ---
 def show_sessions(sessions, movies, halls):
     if not sessions:
         print("Список сеансов пуст")
